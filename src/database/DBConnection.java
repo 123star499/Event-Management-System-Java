@@ -10,7 +10,7 @@ public class DBConnection {
                 con = DriverManager.getConnection(
                         "jdbc:mysql://localhost:3306/eventdb",
                         "root",
-                        "Hardik2023");
+                        "your_password");
                 System.out.println("Database Connected Successfully");
             }
         } catch (Exception e) {
