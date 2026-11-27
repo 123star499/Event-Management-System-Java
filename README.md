@@ -1,22 +1,21 @@
-<<<<<<< HEAD
-## Getting Started
+# Event Management System (Java)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A desktop-based **Event Management System** built using **Java Swing/AWT** and **JDBC** with relational database connectivity. This application streamlines end-to-end event planning workflows—from customer registration to automated invoice generation.
 
-## Folder Structure
+## Key Modules
+- **Customer Management:** Add, update, search, and manage customer records.
+- **Event Planning:** Create and organize event schedules and details.
+- **Vendor & Service Management:** Manage vendors, available event services, and service mappings.
+- **Staff & Event Team Management:** Assign and coordinate staff members for specific events.
+- **Booking Management:** Link customers with events and selected services seamlessly.
+- **Payment & Invoice Generation:** Track payment statuses and generate complete customer invoices.
 
-The workspace contains two folders by default, where:
+## Tech Stack
+- **Language:** Java (Core Java, OOPs, Exception Handling)
+- **GUI:** Java Swing / AWT
+- **Database Connectivity:** JDBC (MySQL)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
-=======
-# Event-Management-System-Java
->>>>>>> 541d78377f5f439fdb751f90d8f58f99383aa3d6
+## How to Run
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/123star499/Event-Management-System-Java.git](https://github.com/123star499/Event-Management-System-Java.git)
