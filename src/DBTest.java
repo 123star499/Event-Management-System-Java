@@ -12,7 +12,7 @@ public class DBTest {
             Connection con = DriverManager.getConnection(
                     "jdbc:mysql://localhost:3306/eventdb",
                     "root",
-                    "Hardik2023");
+                    "Your-Password");
 
             System.out.println("Database Connected Successfully");
 
